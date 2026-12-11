@@ -5,4 +5,4 @@ This is my second AI project, this is a first try to learn how to manipulate a A
 My project today is a CHAT BOT using qwen4 powered by RTX 5080 16 Vram and 32gb.
 
 ***IMPORTANT!!!!***
-i'm USING claude code as a tool and generates FRONTEND code page. The backend system i made it by myself.
+i'm USING claude code as a TOOL and generates FRONTEND code page. The backend system i made by myself.
