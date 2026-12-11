@@ -1,0 +1,11 @@
+bottle==0.13.5
+packaging==26.4
+proxy_tools==0.1.0
+PyQt6==6.12.1
+PyQt6-Qt6==6.12.1
+PyQt6-WebEngine==6.140.1
+PyQt6-WebEngine-Qt6==6.140.0
+PyQt6_sip==13.13.1
+pywebview==6.2.1
+QtPy==2.4.3
+typing_extensions==4.16.0
